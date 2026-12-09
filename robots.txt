@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/sitemap.xml
