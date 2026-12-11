@@ -32,6 +32,7 @@
       "@type": "Dentist",
       "@id": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/#santa-luzia",
       "name": "Dentistas humanizados — Dr. Renato e Dra. Tatiana",
+      "logo": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/assets/logo.jpg",
       "url": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/",
       "telephone": "+55 83 98690-7937",
       "address": {
@@ -69,6 +70,7 @@
       "@type": "Dentist",
       "@id": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/#sao-mamede",
       "name": "Consultório odontológico Dr. Renato e Dra. Tatiana",
+      "logo": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/assets/logo.jpg",
       "url": "https://renato150219.github.io/dentistas-dr-renato-e-dra-tatiana/",
       "telephone": "+55 83 98690-7937",
       "address": {
@@ -166,7 +168,8 @@
     }
   ]
 }</script>
-<link rel="icon" href="data:," />
+<link rel="icon" href="assets/logo.jpg" />
+<link rel="apple-touch-icon" href="assets/logo.jpg" />
 <title>Dentistas Dr. Renato e Dra. Tatiana — Odontologia Humanizada</title>
 <!-- Meta Pixel Code — Rosicleide 1 Pixel (ID 298801185875752) -->
 <script>
@@ -253,11 +256,9 @@ document.addEventListener('click', function (e) {
   .header-in{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 0; }
   .brand{ display:flex; align-items:center; gap:12px; text-decoration:none; min-height:44px; }
   .brand-mark{
-    width:44px; height:44px; border-radius:14px; flex:none;
-    background:var(--teal-deep); color:#eafffa;
-    display:grid; place-items:center; font-weight:800; font-size:15px; letter-spacing:.02em;
+    width:44px; height:44px; border-radius:50%; flex:none;
+    object-fit:cover; border:2px solid #C9A86A; background:#fff;
   }
-  @media (prefers-color-scheme: dark){ .brand-mark{ background:var(--teal-bright); color:#04211c; } }
   .brand-name{ line-height:1.15; }
   .brand-name strong{ display:block; font-size:15px; font-weight:800; letter-spacing:-.01em; }
   .brand-name span{ display:block; font-size:11.5px; font-weight:600; color:var(--ink-3); letter-spacing:.08em; text-transform:uppercase; }
@@ -513,6 +514,7 @@ document.addEventListener('click', function (e) {
     display:flex; flex-wrap:wrap; gap:28px; align-items:flex-start; justify-content:space-between;
     border-top:1px solid var(--line); padding-top:36px;
   }
+  .footer-in .f-brand img{ width:58px; height:58px; border-radius:50%; object-fit:cover; border:2px solid #C9A86A; background:#fff; margin-bottom:12px; }
   .footer-in .f-brand strong{ display:block; font-size:17px; font-weight:800; letter-spacing:-.01em; }
   .footer-in .f-brand span{ display:block; margin-top:5px; font-size:14px; color:var(--ink-3); font-weight:600; }
   .footer-links{ display:flex; flex-wrap:wrap; gap:10px; }
@@ -553,7 +555,7 @@ document.addEventListener('click', function (e) {
 <header class="site" id="topbar">
   <div class="wrap header-in">
     <a class="brand" href="#inicio" aria-label="Dentistas Dr. Renato e Dra. Tatiana — início">
-      <span class="brand-mark" aria-hidden="true">R+T</span>
+      <img class="brand-mark" src="assets/logo.jpg" alt="Logo Odontologia Humanizada — Dr. Renato e Dra. Tatiana" width="44" height="44" />
       <span class="brand-name">
         <strong>Dr. Renato &amp; Dra. Tatiana</strong>
         <span>Dentistas Humanizados</span>
@@ -921,6 +923,7 @@ document.addEventListener('click', function (e) {
   <div class="wrap">
     <div class="footer-in">
       <div class="f-brand">
+        <img src="assets/logo.jpg" alt="Logo Odontologia Humanizada — Dr. Renato e Dra. Tatiana" width="58" height="58" loading="lazy" />
         <strong>Dentistas Dr. Renato e Dra. Tatiana</strong>
         <span>Odontologia humanizada · Santa Luzia e São Mamede — PB</span>
       </div>
